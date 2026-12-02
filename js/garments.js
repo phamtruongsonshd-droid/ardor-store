@@ -443,7 +443,7 @@
     crew:   { kind: "top", top: 132, shoulder: 0.05, hw: 0.36, neck: true },
     tee:    { kind: "top", top: 132, shoulder: 0.08, hw: 0.3, neck: true },
     tank:   { kind: "top", top: 132, shoulder: 0.06, hw: 0.3, neck: true },
-    shirt:  { kind: "top", top: 128, shoulder: 0.1, hw: 0.28, neck: true },
+    shirt:  { kind: "top", top: 128, shoulder: 0.13, hw: 0.28, neck: true },
     jeans:  { kind: "clip", top: 150, hw: 0.42 },
     pants:  { kind: "clip", top: 150, hw: 0.42 }
   };
