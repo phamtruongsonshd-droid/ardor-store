@@ -10,9 +10,9 @@
    Trong theme Shopify (shopify-ardor/), danh sách này và ARDOR_SHOP được dựng sẵn từ
    sản phẩm thật của cửa hàng trước khi file này chạy, nên hai khối dưới bị bỏ qua. */
 window.ARDOR_PRODUCTS = window.ARDOR_PRODUCTS || [
-  { id: "passion-grey",     name: "Passion Hoodie Grey",    type: "pullover", cat: "Hoodies", colorName: "Heather Grey", price: 499000, soldOut: [],
+  { id: "passion-grey",     name: "Grey Heather Hoodie",    type: "pullover", cat: "Hoodies", colorName: "Heather Grey", price: 499000, soldOut: [],
     photo: { front: "assets/products/passion-grey-front.png", back: "assets/products/passion-grey-back.png" } },
-  { id: "passion-black",    name: "Passion Hoodie Black",   type: "pullover", cat: "Hoodies", colorName: "Jet Black",    price: 790000, soldOut: [],
+  { id: "passion-black",    name: "Black Rhinestone Hoodie", type: "pullover", cat: "Hoodies", colorName: "Jet Black",    price: 790000, soldOut: [],
     photo: { front: "assets/products/passion-black-front.png", back: "assets/products/passion-black-back.png" } },
   { id: "cupid-hoodie",     name: "Cupid Heart Zip Hoodie", type: "hoodie", cat: "Hoodies", colorName: "Cloud-wash Black", price: 1590000, soldOut: [],
     photo: { front: "assets/products/cupid-hoodie-front.png", back: "assets/products/cupid-hoodie-back.png" },
