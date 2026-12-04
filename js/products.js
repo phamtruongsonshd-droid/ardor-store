@@ -10,6 +10,10 @@
    Trong theme Shopify (shopify-ardor/), danh sách này và ARDOR_SHOP được dựng sẵn từ
    sản phẩm thật của cửa hàng trước khi file này chạy, nên hai khối dưới bị bỏ qua. */
 window.ARDOR_PRODUCTS = window.ARDOR_PRODUCTS || [
+  { id: "passion-grey",     name: "Passion Hoodie Grey",    type: "pullover", cat: "Hoodies", colorName: "Heather Grey", price: 499000, soldOut: [],
+    photo: { front: "assets/products/passion-grey-front.png", back: "assets/products/passion-grey-back.png" } },
+  { id: "passion-black",    name: "Passion Hoodie Black",   type: "pullover", cat: "Hoodies", colorName: "Jet Black",    price: 790000, soldOut: [],
+    photo: { front: "assets/products/passion-black-front.png", back: "assets/products/passion-black-back.png" } },
   { id: "cupid-hoodie",     name: "Cupid Heart Zip Hoodie", type: "hoodie", cat: "Hoodies", colorName: "Cloud-wash Black", price: 1590000, soldOut: [],
     photo: { front: "assets/products/cupid-hoodie-front.png", back: "assets/products/cupid-hoodie-back.png" },
     onModel: "assets/model/cupid-hoodie.webp" },
@@ -53,6 +57,8 @@ window.ARDOR_SHOP = window.ARDOR_SHOP || {
 
 /* Mô tả theo dòng sản phẩm: dùng ở khung chi tiết. */
 window.ARDOR_COPY = {
+  pullover: { blurb: "Heavyweight fleece pullover with the ARDOR 'Passion' back print.",
+            details: ["Brushed cotton fleece, boxy oversized fit", "Kangaroo pocket, ribbed cuffs and hem", "Tonal AR embroidery on the chest", "ARDOR /'Passion'/ back print, leather patch"] },
   hoodie: { blurb: "Washed heavyweight fleece. Cropped, boxy, zipped.",
             details: ["420gsm cotton fleece, cloud-wash dye", "Cropped boxy fit, dropped shoulders", "Two-way metal zip, lined hood", "Large-format back print"] },
   jeans:  { blurb: "Wide-leg washed denim with tonal baroque embroidery.",

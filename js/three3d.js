@@ -13,7 +13,7 @@ const GW = 120, GH = 160;      // lưới dựng hình (ô 5px)
 const PIVOT = 0.015;           // tâm đung đưa (đỉnh móc) theo chiều cao khung
 const DEG = Math.PI / 180;
 /* Nửa bề dày ở giữa áo (px khung) theo dòng sản phẩm */
-const DEPTH = { hoodie: 40, zip: 40, crew: 34, tee: 28, tank: 24, shirt: 24, jeans: 22, pants: 28, coat: 38, jacket: 32 };
+const DEPTH = { hoodie: 40, zip: 40, pullover: 40, crew: 34, tee: 28, tank: 24, shirt: 24, jeans: 22, pants: 28, coat: 38, jacket: 32 };
 const ROUND = 56;              // bề rộng phần mép bo tròn
 
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

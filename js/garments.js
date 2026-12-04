@@ -344,6 +344,7 @@
   var SHAPES = {
     hoodie: function (c, v) { return hoodieShape(c, v, false); },
     zip: function (c, v) { return hoodieShape(c, v, true); },
+    pullover: function (c, v) { return hoodieShape(c, v, false); },
     crew: crewShape,
     tee: teeShape,
     coat: coatShape,
@@ -412,7 +413,7 @@
     /* Áo sáng màu thì đổ bóng nhẹ tay hơn để không bẩn màu */
     var shadeK = lum(c) > 0.6 ? 0.75 : 1;
     /* Bản vẽ gốc hơi vuông; bóp ngang quanh tâm cho dáng áo thon, hình in giữ nguyên tỉ lệ */
-    var sx = { hoodie: 0.86, zip: 0.86, crew: 0.86, jacket: 0.88, tee: 0.92, coat: 0.9 }[p.type] || 0.88;
+    var sx = { hoodie: 0.86, zip: 0.86, pullover: 0.86, crew: 0.86, jacket: 0.88, tee: 0.92, coat: 0.9 }[p.type] || 0.88;
     var squeeze = ' transform="translate(150 0) scale(' + sx + ' 1) translate(-150 0)"';
 
     return '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ' + VW + " " + VH + '" width="' + VW * 2 + '" height="' + VH * 2 + '">' +
@@ -440,6 +441,7 @@
   var HANG = {
     hoodie: { kind: "top", top: 96, shoulder: 0.3, hw: 0.22 },
     zip:    { kind: "top", top: 96, shoulder: 0.3, hw: 0.22 },
+    pullover: { kind: "top", top: 96, shoulder: 0.3, hw: 0.22 },
     crew:   { kind: "top", top: 132, shoulder: 0.05, hw: 0.36, neck: true },
     tee:    { kind: "top", top: 132, shoulder: 0.08, hw: 0.3, neck: true },
     tank:   { kind: "top", top: 132, shoulder: 0.06, hw: 0.3, neck: true },
